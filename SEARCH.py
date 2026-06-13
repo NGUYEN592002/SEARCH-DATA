@@ -7,7 +7,7 @@ import glob
 # CẤU HÌNH ĐƯỜNG DẪN
 # ===========================
 ROOT_DIR = r"Y:\\"
-DATA_DIR = r"C:\Users\457\Desktop\NGUYEN\HAI_ANTIGRAVITY\DATA"
+DATA_DIR = r"C:\NGUYENHAI"
 
 def get_drawing_codes_from_excels(directory):
     """
